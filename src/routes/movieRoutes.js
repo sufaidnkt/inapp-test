@@ -4,6 +4,6 @@ const movieController = require('../controllers/movieController');
 const { authenticate } = require('../middlewares/auth');
 
 // Search movies/titles (Protected)
-router.get('/search', /*authenticate, */ (req, res) => movieController.search(req, res));
+router.get('/search', authenticate,  (req, res) => movieController.search(req, res));
 
 module.exports = router;

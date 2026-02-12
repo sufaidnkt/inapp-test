@@ -1,4 +1,4 @@
 # This file ensures the datasets folder is tracked by git
-# Place your IMDb dataset files here:
+# Place your dataset files here:
 # - name.basics.tsv
 # - title.basics.tsv

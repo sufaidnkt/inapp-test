@@ -4,9 +4,9 @@ const personController = require('../controllers/personController');
 const { authenticate } = require('../middlewares/auth');
 
 // Search people (Protected)
-router.get('/search', (req, res) => personController.search(req, res));
+router.get('/search', authenticate, (req, res) => personController.search(req, res));
 
 // Get person by ID
-router.get('/:id', (req, res) => personController.getById(req, res));
+router.get('/:id', authenticate, (req, res) => personController.getById(req, res));
 
 module.exports = router;
