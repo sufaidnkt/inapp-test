@@ -1,0 +1,29 @@
+{
+    "name": "Inapp Machine Test Movie API",
+    "version": "1.0.0",
+    "description": "Inapp Machine Test Movie API",
+    "main": "importData.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js",
+        "import:names": "node importData.js --collection=names",
+        "import:titles": "node importData.js --collection=titles",
+        "create-indexes": "node createIndexes.js",
+        "seed:users": "node seedUsers.js"
+    },
+    "keywords": [
+        "Inapp"
+    ],
+    "author": "Sufaid PP",
+    "license": "ISC",
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.1",
+        "ejs": "^4.0.1",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.3",
+        "mongodb": "^6.3.0"
+    }
+}
